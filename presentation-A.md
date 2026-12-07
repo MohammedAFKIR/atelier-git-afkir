@@ -1,5 +1,4 @@
 Nom : Mohammed Afkir A
 Filière : IDSD
-Langage préféré : ...
-Loisir : ...
+Langage préféré : Python
 Loisir : jeux vidéo
